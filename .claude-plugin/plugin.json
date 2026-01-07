@@ -1,0 +1,17 @@
+{
+  "name": "tool-search",
+  "version": "1.0.0",
+  "description": "Intelligent tool discovery for Claude Code - reduces context token usage by 85% through on-demand tool loading using Anthropic's Tool Search Pattern",
+  "author": {
+    "name": "Brian Lopez"
+  },
+  "license": "MIT",
+  "keywords": [
+    "tool-search",
+    "context-optimization",
+    "mcp",
+    "skills",
+    "bm25",
+    "token-reduction"
+  ]
+}

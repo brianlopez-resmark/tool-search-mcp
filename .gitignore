@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output (include in releases, exclude in dev)
+# mcp-server/dist/
+
+# Generated manifests (rebuilt on first use)
+manifests/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+
+# Test coverage
+coverage/
